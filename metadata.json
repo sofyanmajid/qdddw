@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Yalla Shoot Clone",
+  "description": "A high-performance, RTL-ready sports news and live scores application inspired by Yalla Shoot, featuring real-time match updates and news feed.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
